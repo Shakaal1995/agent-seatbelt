@@ -1,0 +1,22 @@
+# Copy to your project root as .seatbelt.toml
+
+protected_branches = ["main", "master", "release"]
+
+# Full-match regexes for commands you always want to allow
+allow_commands = [
+  'git push origin main',
+  'npm publish --dry-run',
+]
+
+# Turn rules off entirely (pinned rules ignore this)
+disable = ["git.reset-hard"]
+
+# Extra secret file patterns on top of the built-ins
+secret_globs = ["*.vault", "prod-*.json"]
+
+# What to do when a command can't be parsed: allow | ask | deny
+opaque = "ask"
+
+[rules]
+"infra.kubectl-delete" = "allow"
+"deploy.*" = "deny"
