@@ -84,7 +84,7 @@ def gemini_out(dec: Decision) -> dict:
     reason = "agent-seatbelt: " + dec.reason
     if dec.action == "ask":
         reason += " (needs human approval: ask the user to run it, or allow-list it in .seatbelt.toml)"
-    return {"decision": "deny", "reason": reason, "systemMessage": "🛡 agent-seatbelt blocked a tool call"}
+    return {"decision": "deny", "reason": reason, "systemMessage": "agent-seatbelt blocked a tool call"}
 
 
 # ------------------------------------------------------------ cursor

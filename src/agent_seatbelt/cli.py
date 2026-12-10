@@ -106,7 +106,7 @@ def cmd_install(a) -> int:
                 if not any(h.get("command") == cmd for h in lst):
                     lst.append({"command": cmd})
     _merge_json(path, mutate)
-    print(f"✓ agent-seatbelt installed for {a.agent}: {path}")
+    print(f"installed agent-seatbelt hook for {a.agent}: {path}")
     print("  test it:  seatbelt check 'rm -rf ~'")
     return 0
 
@@ -140,8 +140,8 @@ def cmd_rules(a) -> int:
     prefixes = "fs|disk|perm|exec|git|db|infra|cloud|github|deploy|publish|sys|secret|net|parse|seatbelt"
     ids = sorted({i for i in _re.findall(rf'"((?:{prefixes})\.[a-z0-9\-]+)"', src)})
     for i in ids:
-        print(f"{'📌 ' if i in PINNED else '   '}{i}")
-    print(f"\n{len(ids)} rules · 📌 = pinned (cannot be loosened by a project config)")
+        print(f"{'* ' if i in PINNED else '  '}{i}")
+    print(f"\n{len(ids)} rules (* = pinned, a project config can't loosen these)")
     return 0
 
 
