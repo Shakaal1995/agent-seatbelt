@@ -9,7 +9,7 @@ description = "Parser-based guard that stops AI coding agents (Claude Code, Gemi
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10"
-authors = [{ name = "Varun Narang", email = "varun.narang95@gmail.com" }]
+authors = [{ name = "Varun Narang" }]
 keywords = ["ai-agents", "claude-code", "gemini-cli", "cursor", "security", "hooks", "llm", "guardrails", "mcp", "devsecops"]
 classifiers = [
   "Development Status :: 4 - Beta",
