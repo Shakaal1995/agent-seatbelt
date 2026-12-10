@@ -155,3 +155,5 @@ About 1,300 lines of Python. If the hook itself crashes on a shell command it an
 The most useful thing you can send is a command that gets through, or a normal one that gets blocked. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 MIT licensed.
+
+If it saves you from one bad command, a star or a follow is appreciated.
